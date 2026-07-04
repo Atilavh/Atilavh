@@ -26,6 +26,8 @@ BackEnd programmer 🖥, Computer engineering student👨‍💻
 [![Figma](https://skillicons.dev/icons?i=figma&theme=dark)](https://skillicons.dev)
 [![Wordpress](https://skillicons.dev/icons?i=wordpress)](https://skillicons.dev)
 [![Md](https://skillicons.dev/icons?i=md)](https://skillicons.dev)
+[![fastapi](https://skillicons.dev/icons?i=fastapi)](https://skillicons.dev)
+[![bots](https://skillicons.dev/icons?i=bots)](https://skillicons.dev)
 
 <br />
 
@@ -66,7 +68,7 @@ class About-Me(Me):
 
 <h2 align="left">What am I doing now?🌚</h2>
 
- <h3 align="left">🌟Development of the CarTac.ir project</h3>
+ <h3 align="left">🌟Development the start_up</h3>
  <h3 align="left">🌟Learn the Ai</h3>
 
 <br />
