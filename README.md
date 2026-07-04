@@ -3,9 +3,12 @@
 <img align="center" src="https://raw.githubusercontent.com/imrrobat/imrrobat/d1b244e170d2b75fdda3efd499eaaf163f7a617c/images/github-contribution-grid-snake.svg" />
 
 <h2 align="center">Hi! Im Atila Valizadeh🖐</h2>
-<p align="center">
-BackEnd programmer 🖥, Computer engineering student👨‍💻 
-</p>
+
+<div data-importer="image" align="center">
+  <img data-importer="image" height="150" src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif"  />
+</div>
+
+
 
 <br />
 
@@ -42,28 +45,7 @@ BackEnd programmer 🖥, Computer engineering student👨‍💻
 ## :envelope_with_arrow:My Email: [`Send Message`](https://atilavalizadeh86@gmail.com):email:
 
 <br />
-<br />
 
-## :red_circle:About Me:
-
-```python
-From Atila.Vh import About-Me
-
-class About-Me(Me):
-  Givenname = 'Atila'
-  Surname = 'Valizadeh'
-  Nickname = 'Atilavh'
-  Age = 19
-  From the = {
-    'IRAN':'Tabriz City'
-  }
-  Bio = "Hi! Im Atila Valizadeh You can call me atila im from Iran and Tabriz City Im Full stack programmer 🖥,
-  You can contact me on Telegram and Gmail and Sometimes in instagram,
-  I hope you have a good time with me♥️"
-
-```
-<br />
-<br />
 
 
 <h2 align="left">What am I doing now?🌚</h2>
