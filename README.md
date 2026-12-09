@@ -31,7 +31,7 @@
 [![Md](https://skillicons.dev/icons?i=md)](https://skillicons.dev)
 [![fastapi](https://skillicons.dev/icons?i=fastapi)](https://skillicons.dev)
 [![bots](https://skillicons.dev/icons?i=bots)](https://skillicons.dev)
-[![rust](https://skillicons.dev/icons?i=bots)](https://skillicons.dev)
+[![rust](https://skillicons.dev/icons?i=rust)](https://skillicons.dev)
 
 <br />
 
