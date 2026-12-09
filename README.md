@@ -97,17 +97,21 @@ focus:
   - Scalable Architecture
 ```
 
+
 ## `04 // GITHUB TELEMETRY`
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=Atilavh&show_icons=true&hide_border=true&bg_color=080D12&title_color=00FF9C&icon_color=7B61FF&text_color=C9D1D9&rank_icon=github" />
-
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Atilavh&layout=compact&hide_border=true&bg_color=080D12&title_color=00FF9C&text_color=C9D1D9" />
+<img width="100%" src="./assets/overview.dark.svg" />
 
 <br/><br/>
 
-<img width="75%" src="https://streak-stats.demolab.com?user=Atilavh&hide_border=true&background=080D12&ring=00FF9C&fire=7B61FF&currStreakLabel=00FF9C&sideLabels=C9D1D9&currStreakNum=FFFFFF" />
+<img width="48%" src="./assets/languages.dark.svg" />
+<img width="48%" src="./assets/contributions.dark.svg" />
+
+<br/><br/>
+
+<img width="85%" src="./assets/repositories.dark.svg" />
 
 </div>
 
@@ -115,11 +119,14 @@ focus:
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Atilavh&bg_color=080D12&color=00FF9C&line=7B61FF&point=FFFFFF&area=true&hide_border=true&custom_title=SYSTEM%20ACTIVITY" />
+<img width="100%" src="./assets/rhythm.dark.svg" />
+
+<br/><br/>
 
 <img width="100%" src="https://raw.githubusercontent.com/Atilavh/Atilavh/output/github-contribution-grid-snake-dark.svg" />
 
 </div>
+
 
 ## `06 // ESTABLISH CONNECTION`
 
