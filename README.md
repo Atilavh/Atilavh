@@ -106,8 +106,9 @@ focus:
 
 <br/><br/>
 
-<img width="48%" src="./assets/languages.dark.svg" />
-<img width="48%" src="./assets/contributions.dark.svg" />
+<img width="100%" src="./assets/languages.dark.svg" />
+
+<img width="100%" src="./assets/contributions.dark.svg" />
 
 <br/><br/>
 
