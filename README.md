@@ -1,210 +1,149 @@
- <!-- ATILA VALIZADEH | DARK CINEMATIC PROFILE -->
+ <div align="center">
 
-<div align="center">
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=260&color=0:050505,25:101B20,50:00FF9C,75:5B2EFF,100:050505&text=ATILA%20VALIZADEH&fontColor=FFFFFF&fontSize=48&fontAlignY=45&stroke=00FF9C&strokeWidth=1&animation=twinkling" />
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:050816,30:101B3C,65:312E81,100:050816&text=ATILA%20VALIZADEH&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=PYTHON%20BACKEND%20DEVELOPER&descSize=17&descAlignY=58&animation=fadeIn" />
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2500&pause=900&color=8295FF&center=true&vCenter=true&width=650&lines=Hello%2C+World!+I'm+Atila+Valizadeh.;Python+Backend+Developer+%F0%9F%90%8D;Building+Scalable+Backend+Systems.;Turning+Ideas+Into+Reality.;Always+Learning.+Always+Building." />
+<img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&size=21&duration=2200&pause=700&color=00FF9C&center=true&vCenter=true&width=650&lines=%3E+SYSTEM+INITIALIZED...;%3E+PYTHON+BACKEND+ENGINEER;%3E+BUILDING+THE+NEXT+THING;%3E+IDEAS+INTO+REALITY." />
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=Atilavh&style=for-the-badge&color=312E81&label=PROFILE+VISITORS" />
-
-<br/><br/>
-
-**Engineering ideas into reality.**
-
-[![GitHub](https://img.shields.io/badge/GitHub-Atilavh-111827?style=for-the-badge&logo=github)](https://github.com/Atilavh)
-[![Telegram](https://img.shields.io/badge/Telegram-Contact-111827?style=for-the-badge&logo=telegram)](https://t.me/Atila_Vh)
-[![Instagram](https://img.shields.io/badge/Instagram-Follow-111827?style=for-the-badge&logo=instagram)](https://instagram.com/atila_vh)
+[![GitHub](https://img.shields.io/badge/GITHUB-ACCESS-00FF9C?style=for-the-badge&logo=github&logoColor=black)](https://github.com/Atilavh)
+[![Telegram](https://img.shields.io/badge/TRANSMISSION-TELEGRAM-7B61FF?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Atila_Vh)
+[![Email](https://img.shields.io/badge/CONTACT-EMAIL-00FF9C?style=for-the-badge&logo=gmail&logoColor=black)](mailto:atilavalizadeh86@gmail.com)
 
 </div>
 
----
+<br/>
 
-<div align="left">
+## `01 // SYSTEM IDENTITY`
 
-<img src="https://capsule-render.vercel.app/api?type=transparent&height=50&text=01%20/%20WHO%20AM%20I%3F&fontSize=23&fontColor=8295FF&fontAlign=0" width="100%" />
-
-</div>
-
-```python
-class AtilaValizadeh:
-
-    def __init__(self):
-        self.name = "Atila Valizadeh"
-        self.username = "Atilavh"
-        self.role = "Python Backend Developer"
-
-        self.languages = ["Python", "Rust (Learning)"]
-
-        self.backend = [
-            "Django",
-            "FastAPI",
-            "REST APIs"
-        ]
-
-        self.databases = [
-            "PostgreSQL",
-            "MySQL",
-            "Redis"
-        ]
-
-        self.tools = [
-            "Docker",
-            "Git",
-            "Linux"
-        ]
-
-        self.currently_learning = [
-            "Artificial Intelligence",
-            "Software Architecture",
-            "System Design"
-        ]
-
-    def motto(self):
-        return "Turning ideas into reality."
-
-
-me = AtilaValizadeh()
-print(me.motto())
+```text
+┌──────────────────────────────────────────────────────────┐
+│  USER: ATILA VALIZADEH                                    │
+│  ROLE: PYTHON BACKEND DEVELOPER                           │
+│  STATUS: BUILDING                                         │
+│                                                          │
+│  MISSION                                                  │
+│  ├── Engineer reliable backend systems                   │
+│  ├── Design scalable applications                        │
+│  ├── Solve complex problems                               │
+│  └── Turn ideas into working products                     │
+│                                                          │
+│  CURRENTLY EXPLORING                                      │
+│  ├── Artificial Intelligence                              │
+│  ├── Software Architecture                               │
+│  └── Rust                                                 │
+└──────────────────────────────────────────────────────────┘
 ```
 
-I'm a Python backend developer passionate about software engineering, building reliable applications, and designing scalable backend systems.
 
-I enjoy solving problems, learning new technologies, and transforming ideas into real-world projects.
+## `02 // TECH MODULES`
 
----
-
-<div align="left">
-
-<img src="https://capsule-render.vercel.app/api?type=transparent&height=50&text=02%20/%20TECH%20ARSENAL&fontSize=23&fontColor=8295FF&fontAlign=0" width="100%" />
-
+### `01 — PROGRAMMING LANGUAGES`
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=python,rust&theme=dark" />
+  <br/>
 </div>
+
+### `02 — FRAMEWORKS & LIBRARIES`
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=django,fastapi&theme=dark" />
+  <br/>
+</div>
+
+### `03 — DATABASES & CACHING`
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,redis&theme=dark" />
+  <br/>
+</div>
+
+### `04 — DEVOPS & INFRASTRUCTURE`
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=docker,linux,ubuntu&theme=dark" />
+  <br/>
+</div>
+
+### `05 — MONITORING & OBSERVABILITY`
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=prometheus,grafana&theme=dark" />
+  <br/>
+</div>
+
+### `06 — DEVELOPMENT TOOLS`
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,postman,pycharm,vscode&theme=dark" />
+  <br/>
+</div>
+
+
+## `03 // ACTIVE PROJECT`
 
 <div align="center">
 
-**LANGUAGES & FRAMEWORKS**
-
-<img src="https://skillicons.dev/icons?i=python,django,fastapi,rust&theme=dark" />
-
-<br/><br/>
-
-**DATABASES & CACHING**
-
-<img src="https://skillicons.dev/icons?i=postgres,mysql,redis&theme=dark" />
-
-<br/><br/>
-
-**TOOLS & ENVIRONMENT**
-
-<img src="https://skillicons.dev/icons?i=docker,git,github,linux,ubuntu,postman,pycharm,vscode&theme=dark" />
+<img width="90%" src="https://capsule-render.vercel.app/api?type=rect&height=110&color=0:071A15,50:004D40,100:00FF9C&text=AURAGAME&fontSize=38&fontColor=FFFFFF&fontAlignY=50&animation=fadeIn" />
 
 </div>
 
----
+**A competitive gaming ecosystem.**
 
-<div align="left">
+Developing a platform for tournament organization, player connections, competitive experiences, and rewards.
 
-<img src="https://capsule-render.vercel.app/api?type=transparent&height=50&text=03%20/%20CURRENTLY%20BUILDING&fontSize=23&fontColor=8295FF&fontAlign=0" width="100%" />
+```yaml
+project: AuraGame
+category: Gaming Platform
+focus:
+  - Backend Engineering
+  - Tournament Management
+  - Authentication & Security
+  - Scalable Architecture
+```
 
-</div>
+## `04 // GITHUB TELEMETRY`
 
 <div align="center">
 
-### ⚡ AuraGame
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=Atilavh&show_icons=true&hide_border=true&bg_color=080D12&title_color=00FF9C&icon_color=7B61FF&text_color=C9D1D9&rank_icon=github" />
 
-**Competitive Gaming Tournament Platform**
-
-Building a platform focused on organizing gaming tournaments, connecting players, and managing competitive experiences.
-
-<br/>
-
-[![Project](https://img.shields.io/badge/PROJECT-AuraGame-312E81?style=for-the-badge&logo=github)](https://github.com/Atilavh)
-
-</div>
-
-<br/>
-
-- Developing backend services with Python.
-- Exploring software architecture and clean code.
-- Learning Artificial Intelligence.
-- Exploring Rust and systems programming.
-
----
-
-<div align="left">
-
-<img src="https://capsule-render.vercel.app/api?type=transparent&height=50&text=04%20/%20GITHUB%20ANALYTICS&fontSize=23&fontColor=8295FF&fontAlign=0" width="100%" />
-
-</div>
-
-<div align="center">
-
-<img width="95%" src="https://github-readme-stats.vercel.app/api?username=Atilavh&show_icons=true&theme=tokyonight&hide_border=true&bg_color=050816&title_color=8295FF&icon_color=8295FF&text_color=C9D1D9&rank_icon=github" />
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Atilavh&layout=compact&hide_border=true&bg_color=080D12&title_color=00FF9C&text_color=C9D1D9" />
 
 <br/><br/>
 
-<img width="95%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Atilavh&layout=compact&theme=tokyonight&hide_border=true&bg_color=050816&title_color=8295FF&text_color=C9D1D9" />
-
-<br/><br/>
-
-<img width="95%" src="https://streak-stats.demolab.com?user=Atilavh&theme=tokyonight&hide_border=true&background=050816&ring=8295FF&fire=8295FF&currStreakLabel=8295FF" />
+<img width="75%" src="https://streak-stats.demolab.com?user=Atilavh&hide_border=true&background=080D12&ring=00FF9C&fire=7B61FF&currStreakLabel=00FF9C&sideLabels=C9D1D9&currStreakNum=FFFFFF" />
 
 </div>
 
----
-
-<div align="left">
-
-<img src="https://capsule-render.vercel.app/api?type=transparent&height=50&text=05%20/%20CONTRIBUTION%20TIMELINE&fontSize=21&fontColor=8295FF&fontAlign=0" width="100%" />
-
-</div>
+## `05 // ACTIVITY STREAM`
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Atilavh&bg_color=050816&color=8295FF&line=6366F1&point=FFFFFF&area=true&hide_border=true&custom_title=MY%20CODING%20JOURNEY" />
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Atilavh&bg_color=080D12&color=00FF9C&line=7B61FF&point=FFFFFF&area=true&hide_border=true&custom_title=SYSTEM%20ACTIVITY" />
 
-<br/>
-
-<img width="100%" src="https://raw.githubusercontent.com/Atilavh/Atilavh/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" />
+<img width="100%" src="https://raw.githubusercontent.com/Atilavh/Atilavh/output/github-contribution-grid-snake-dark.svg" />
 
 </div>
 
----
-
-<div align="left">
-
-<img src="https://capsule-render.vercel.app/api?type=transparent&height=50&text=06%20/%20LET'S%20CONNECT&fontSize=23&fontColor=8295FF&fontAlign=0" width="100%" />
-
-</div>
+## `06 // ESTABLISH CONNECTION`
 
 <div align="center">
 
 <a href="https://github.com/Atilavh">
-<img src="https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/GITHUB-00FF9C?style=flat-square&logo=github&logoColor=black" />
 </a>
-
 <a href="https://t.me/Atila_Vh">
-<img src="https://img.shields.io/badge/Telegram-111827?style=for-the-badge&logo=telegram&logoColor=26A5E4" />
+<img src="https://img.shields.io/badge/TELEGRAM-7B61FF?style=flat-square&logo=telegram&logoColor=white" />
 </a>
-
 <a href="https://instagram.com/atila_vh">
-<img src="https://img.shields.io/badge/Instagram-111827?style=for-the-badge&logo=instagram&logoColor=E4405F" />
+<img src="https://img.shields.io/badge/INSTAGRAM-FF3CAC?style=flat-square&logo=instagram&logoColor=white" />
 </a>
-
 <a href="mailto:atilavalizadeh86@gmail.com">
-<img src="https://img.shields.io/badge/Email-111827?style=for-the-badge&logo=gmail&logoColor=EA4335" />
+<img src="https://img.shields.io/badge/EMAIL-00FF9C?style=flat-square&logo=gmail&logoColor=black" />
 </a>
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3000&pause=1000&color=8295FF&center=true&vCenter=true&width=600&lines=Thanks+for+visiting+my+profile!;Keep+learning.+Keep+building.;See+you+in+the+next+commit." />
+<img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&size=17&duration=3000&pause=1000&color=00FF9C&center=true&vCenter=true&width=500&lines=CONNECTION+ESTABLISHED.;THANKS+FOR+VISITING.;END+OF+TRANSMISSION." />
 
-<br/><br/>
+<br/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=130&section=footer&color=0:050816,50:312E81,100:050816" />
-
-**© 2026 Atila Valizadeh | Built with Python & Passion.**
+<sub>ENGINEERED WITH CURIOSITY. POWERED BY COFFEE. ☕</sub>
 
 </div>
